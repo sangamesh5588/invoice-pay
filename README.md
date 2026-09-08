@@ -1,16 +1,30 @@
-# invoice_pay
+# 🧾 InvoicePay — GST-Compliant Billing & Invoicing Mobile Application
 
-A new Flutter project.
+[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
+[![Supabase](https://img.shields.io/badge/Backend-Supabase_Flutter-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
+[![PDF](https://img.shields.io/badge/Engine-PDF_Generation_%26_Print-E53935?style=for-the-badge)](https://pub.dev/packages/pdf)
 
-## Getting Started
+> **InvoicePay** is a cross-platform mobile business utility built with **Flutter** and **Supabase**. It streamlines GST calculation, professional invoice PDF generation, automated receipt printing, and client payment tracking.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 📄 **On-Device PDF Compilation:** Generates print-ready, formatted GST tax invoices in milliseconds.
+- 🖨️ **Direct Wireless Printing:** Native Android & iOS printing support via the `printing` plugin.
+- ☁️ **Cloud Invoice Archiving:** Invoices and client records backed up securely to Supabase PostgreSQL.
+- 📱 **Offline-Ready Billing:** Create invoices on the go without requiring active internet connectivity.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🚀 Quick Start
+```bash
+git clone https://github.com/sangamesh5588/invoice-pay.git
+cd invoice-pay
+flutter pub get
+flutter run
+```
+
+## 🛡️ License
+Copyright © 2026 Sangamesh K. All rights reserved.
